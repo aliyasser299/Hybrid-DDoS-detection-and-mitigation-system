@@ -53,4 +53,4 @@ This layered architecture balances **detection speed and accuracy**: thresholds 
 - Low computational overhead
 - Protection against volumetric attacks such as **SYN, UDP, and ICMP floods**
 
-The modular design also provides a foundation for future extensions such as **rate limiting, SDN integration, and advanced behavioral analysis**. fileciteturn2file0L174-L181
+The modular design also provides a foundation for future extensions such as **rate limiting, SDN integration, and advanced behavioral analysis**.
